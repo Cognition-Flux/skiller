@@ -210,6 +210,8 @@ Tell Claude to create the team using the prompt from Step 4. Claude will:
 | **Split panes** | Each teammate gets its own pane. Requires tmux or iTerm2. | Visual monitoring |
 | **Auto** (default) | Uses split panes if in tmux, in-process otherwise | Automatic |
 
+> **Machines without tmux** (e.g. where Herdr is the terminal multiplexer): split panes are unavailable, so teammates run in-process (`"auto"` falls back to it). Don't install tmux just for split panes; set `"teammateMode": "in-process"`.
+
 Configure in settings:
 ```json
 { "teammateMode": "in-process" }

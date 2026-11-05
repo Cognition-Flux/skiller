@@ -34,6 +34,8 @@ Or export in shell before launching: `export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAM
 | VS Code integrated terminal | Not supported — use external terminal |
 | Windows Terminal / Ghostty | Not supported — use tmux in a regular terminal |
 
+> Where tmux is absent on purpose (e.g. machines that use Herdr), in-process teammates are the expected behaviour: do not install tmux; set `"teammateMode": "in-process"`.
+
 **Workaround**: Use in-process mode (`--teammate-mode in-process`).
 
 ## Teammate Behavior Issues
