@@ -37,6 +37,8 @@ sudo apt install tmux   # Debian/Ubuntu
 brew install tmux        # macOS
 ```
 
+> On a machine without tmux (e.g. one that uses Herdr as its terminal multiplexer), skip this step: use `"teammateMode": "in-process"` instead of installing tmux.
+
 **iTerm2** (macOS — use `tmux -CC` for native integration):
 1. Install `it2` CLI: https://github.com/mkusaka/it2
 2. Enable Python API: iTerm2 → Settings → General → Magic → Enable Python API

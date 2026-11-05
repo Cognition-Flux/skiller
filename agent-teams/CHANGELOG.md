@@ -1,3 +1,11 @@
+## 2026-11-05 — Note for machines without tmux
+
+### Signals observed
+- On a machine where Herdr replaced tmux, the skill's split-pane prerequisites told the reader to install tmux, which the machine's owner does not want.
+
+### Changes made
+- A short note beside each tmux install instruction (SKILL.md display modes, references/hooks-and-config.md split-pane setup, references/troubleshooting.md): without tmux, teammates run in-process; do not install it for split panes; set `"teammateMode": "in-process"`.
+
 ## 2026-04-21 — Auto-decide specialists elevation, doc-sync with code.claude.com, cross-project portability
 
 ### Signals observed
